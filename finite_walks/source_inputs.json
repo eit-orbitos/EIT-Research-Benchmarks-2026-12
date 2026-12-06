@@ -1,0 +1,27 @@
+{
+  "reset": {
+    "doi": "10.3390/e25020293",
+    "publisher_pdf": "https://www.mdpi.com/1099-4300/25/2/293/pdf?version=1676517778",
+    "locator": "Section 2.1, printed page 3, equations (1) and (2) and the sentence before (2).",
+    "eq1": "Pstar[i,j] = (1-gamma) * P[i,j] + gamma * indicator(j == r)",
+    "eq2_reading": "Gamma[i,i] = 1-gamma for every i. G[i,r] = gamma except G[r,r] = 0. Pstar = Gamma*P + G."
+  },
+  "target_mean": {
+    "chapter_doi": "10.1007/978-3-031-28276-8_2",
+    "checked_version": "https://arxiv.org/pdf/2411.08608v1",
+    "second_text_for_eq8": "https://repository.ukim.mk/handle/20.500.12188/28324",
+    "locator": "arXiv v1, printed page 3, equations (7) and (8). Table 1 on printed page 9.",
+    "eq7": "g[z] = sum(m[a,z] for a different from z)/(N-1)",
+    "eq8": "G = sum(g[z] for all z)",
+    "prose_operation": "average over targets"
+  },
+  "table_columns": ["network", "directed", "N", "L", "reported_average_degree", "reported_density"],
+  "table_rows": [
+    ["Internet", false, 6474, 13233, "4.29", "0.0006"],
+    ["Wikipedia", true, 4051, 119000, "27.62", "0.0068"],
+    ["Euroroad", false, 1039, 1305, "2.51", "0.0024"],
+    ["FB-Pages", false, 620, 2102, "3.39", "0.0109"],
+    ["Bio-diseasome", false, 516, 1188, "2.30", "0.0089"],
+    ["CA-netscience", false, 379, 914, "2.41", "0.0128"]
+  ]
+}

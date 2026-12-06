@@ -1,0 +1,25 @@
+{
+  "python": "3.12.16",
+  "sympy": "1.14.0",
+  "platform": "Linux x86_64",
+  "runs": [
+    {
+      "entry": "audit.py",
+      "exit": 0,
+      "stdout_sha256": "1fe92e9222b4665b16db401078e1895602b1c54198a48a1e9d1726b49915cbc6",
+      "stderr_bytes": 0
+    },
+    {
+      "entry": "crosscheck.py",
+      "exit": 0,
+      "stdout_sha256": "a4424f11abe3049679cfb7b1ea20b1a6f3a87dd20f2f4ea77b83dafdf71ebcd5",
+      "stderr_bytes": 0
+    },
+    {
+      "entry": "sojourn.py",
+      "exit": 0,
+      "stdout_sha256": "432f27a9b54ec77c7305326b8da5929c60cba3958f1ad8fbc5b15f0c80d306ee",
+      "stderr_bytes": 0
+    }
+  ]
+}

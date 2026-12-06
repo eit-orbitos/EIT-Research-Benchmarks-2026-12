@@ -1,0 +1,20 @@
+{
+  "entropy": {
+    "url": "https://www.mdpi.com/1099-4300/25/2/293",
+    "size": 105789,
+    "sha256": "c2052b53da07528977800278f2999d0f876eebee7175b57e32f93e658e822e5f",
+    "representation": "Retrieved HTML text saved as UTF-8 with terminal newline, normalized by the retrieval service. See source_inputs.json for the distributed transcription."
+  },
+  "memory": {
+    "url": "https://arxiv.org/html/2411.08608v1",
+    "size": 27275,
+    "sha256": "488c254a6b4ab0b7273cb3323d12f6fe6a2ade10e727474a41f45e1255306df2",
+    "representation": "Retrieved HTML text saved as UTF-8 with terminal newline, normalized by the retrieval service. See source_inputs.json for the distributed transcription."
+  },
+  "semimarkov": {
+    "url": "https://arxiv.org/html/2508.06961v2",
+    "size": 22985,
+    "sha256": "a396546f63ff34dbc893bae6201018c723b47e586cf8719603025b794e24b6bf",
+    "representation": "Retrieved HTML text saved as UTF-8 with terminal newline, normalized by the retrieval service. See sojourn.py for the distributed transcription."
+  }
+}
