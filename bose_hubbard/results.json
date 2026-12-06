@@ -1,0 +1,33 @@
+{
+  "comparisons": 6561,
+  "corrected_identity_matches": 6561,
+  "fixed_particle_witness": {
+    "C": "1",
+    "E_D": "4/5",
+    "H": "-1/5",
+    "N": 1,
+    "n": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "y": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "grid": [
+    2,
+    2
+  ],
+  "labels": [
+    0,
+    1,
+    2
+  ],
+  "printed_equality_mismatches": 6480,
+  "zero_offset_controls": 81
+}
