@@ -1,0 +1,96 @@
+{
+  "matched": 22,
+  "total": 22,
+  "extra": [],
+  "cases": [
+    {
+      "id": "DRU-01",
+      "status": "match"
+    },
+    {
+      "id": "DRU-02",
+      "status": "match"
+    },
+    {
+      "id": "DRU-03",
+      "status": "match"
+    },
+    {
+      "id": "DRU-04",
+      "status": "match"
+    },
+    {
+      "id": "DRU-05",
+      "status": "match"
+    },
+    {
+      "id": "DRU-06",
+      "status": "match"
+    },
+    {
+      "id": "DRU-07",
+      "status": "match"
+    },
+    {
+      "id": "BHM-01",
+      "status": "match"
+    },
+    {
+      "id": "BHM-02",
+      "status": "match"
+    },
+    {
+      "id": "BHM-03",
+      "status": "match"
+    },
+    {
+      "id": "BHM-04",
+      "status": "match"
+    },
+    {
+      "id": "BHM-05",
+      "status": "match"
+    },
+    {
+      "id": "BHM-06",
+      "status": "match"
+    },
+    {
+      "id": "BHM-07",
+      "status": "match"
+    },
+    {
+      "id": "BHM-08",
+      "status": "match"
+    },
+    {
+      "id": "BHM-09",
+      "status": "match"
+    },
+    {
+      "id": "BHM-10",
+      "status": "match"
+    },
+    {
+      "id": "POL-01",
+      "status": "match"
+    },
+    {
+      "id": "POL-02",
+      "status": "match"
+    },
+    {
+      "id": "POL-03",
+      "status": "match"
+    },
+    {
+      "id": "POL-04",
+      "status": "match"
+    },
+    {
+      "id": "POL-05",
+      "status": "match"
+    }
+  ],
+  "passed": true
+}

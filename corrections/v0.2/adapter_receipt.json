@@ -1,0 +1,63 @@
+{
+  "bridge_findings": {
+    "BR-01": "OPEN",
+    "BR-02": "OPEN",
+    "BR-03": "OPEN",
+    "BR-04": "OPEN",
+    "BR-05": "OPEN"
+  },
+  "contract_version": "0.2.4",
+  "eureka_validation": "NOT_PROVEN",
+  "evidence_inventory": [
+    {
+      "byte_length": 5878,
+      "execution_attestation": "NO_EVIDENCE",
+      "filename": "inputs.json",
+      "integrity": "MATCH",
+      "json_top_level_keys": [
+        "cases"
+      ],
+      "origin_authenticity": "UNKNOWN",
+      "reference_sha256": "4a1d0e2d48e402c01f4d6b0f74a96cb0df4891d468fab001c6324b2db81e6f4e",
+      "sha256_local_recomputed": "4a1d0e2d48e402c01f4d6b0f74a96cb0df4891d468fab001c6324b2db81e6f4e",
+      "status": "INSPECTED"
+    }
+  ],
+  "final_adapter_assessment": "DOCUMENTARY_INSPECTION_ONLY",
+  "genius_g4_vs_program_lang_gate4": "DISTINCT_UNRELATED_NAMESPACES",
+  "genius_review_recommendations": {
+    "G1": "PENDING",
+    "G2": "PENDING",
+    "G3": "UNRESOLVED",
+    "G4": "UNRESOLVED",
+    "G5": "NOT_TESTABLE_CURRENT_EVIDENCE"
+  },
+  "implementation_approval": "NO",
+  "kimi_findings": {
+    "KB-01": "OPEN",
+    "KB-02": "OPEN",
+    "KB-03": "OPEN",
+    "KB-04": "OPEN",
+    "KB-05": "OPEN",
+    "KB-06": "OPEN",
+    "KB-07": "OPEN"
+  },
+  "limitations": [
+    "Hashes demonstrate byte agreement, not authenticity, execution, physical claims or scientific validity.",
+    "No native Analyzer functions, Program Lang code, or Bridge programs were run.",
+    "No G1-G5 result or release gate is changed by this report."
+  ],
+  "program_lang_reference": {
+    "B4": "NOT_CLOSED",
+    "GATE4": "NOT_SATISFIED",
+    "N1": "OPEN_BLOCKING",
+    "RG6": "OPEN",
+    "V0.3": "QUALIFIED_RATIFIED",
+    "provenance": "AUTHOR_SUPPLIED_NOT_RERATIFIED"
+  },
+  "project_runtime": "NOT_RUN",
+  "report_kind": "DOCUMENTARY_AUDIT_ONLY",
+  "source_observation": "LOCAL_CAPTURED_BYTES",
+  "status_constants_as_of": "2026-10-26",
+  "status_constants_authority": "HISTORICAL_REPORTED_SNAPSHOT_NOT_LIVE"
+}

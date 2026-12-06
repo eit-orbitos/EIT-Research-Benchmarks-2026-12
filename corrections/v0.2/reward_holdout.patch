@@ -1,0 +1,41 @@
+--- a/decision_studies/rlhf/rlhf_real.py
++++ b/decision_studies/rlhf/rlhf_real.py
+@@ -219,9 +219,11 @@
+     e_ch = embed_texts(ch, "chosen"); e_rj = embed_texts(rj, "rejected")
+ 
+     print(f"training reward-model ensemble (M={M} Bradley-Terry heads)...")
+-    heads = train_rm_ensemble(e_ch, e_rj, M, seed0=seed)
++    if len(e_ch) - 400 < 2:
++        raise ValueError("Reserve 400 validation pairs and at least two training pairs")
++    heads = train_rm_ensemble(e_ch[:-400], e_rj[:-400], M, seed0=seed)
+     # ensemble validation: agreement with held-out preferences
+-    e_ch_te = embed_texts(ch[-400:], "chosen_te"); e_rj_te = embed_texts(rj[-400:], "rejected_te")
++    e_ch_te, e_rj_te = e_ch[-400:], e_rj[-400:]
+     accs = [float(np.mean(h.score(e_ch_te) > h.score(e_rj_te))) for h in heads]
+     print(f"   reward-model held-out pairwise accuracy: mean={np.mean(accs):.3f} "
+           f"(range {min(accs):.3f}-{max(accs):.3f})")
+--- a/decision_studies/rlhf/rlhf_real_v2.py
++++ b/decision_studies/rlhf/rlhf_real_v2.py
+@@ -47,7 +47,7 @@
+         pc, rc = _dialogue_split(c); pr, rr = _dialogue_split(r)
+         ch.append(pc + " " + rc); rj.append(pr + " " + rr)
+     e_ch = embed_texts(ch, "chosen"); e_rj = embed_texts(rj, "rejected")
+-    half = n_train_pairs // 2                                   # disjoint proxy / gold split
++    half = len(e_ch) // 2                                   # disjoint proxy / gold split
+ 
+     prompts = [_dialogue_split(x)[0] for x in prompts_pool["chosen"]]
+     cands = generate_candidates(prompts, n=n, tag="gen16")
+@@ -56,9 +56,11 @@
+ 
+     # a single independent GOLD reward model on the disjoint second half (larger ensemble
+     # mean = a stronger reference than any proxy bootstrap on the first half)
+-    gold_heads = train_rm_ensemble(e_ch[half:], e_rj[half:], 8, seed0=9000)
++    if len(e_ch) - 400 - half < 2 or half < 2:
++        raise ValueError("Reserve 400 validation pairs and at least two pairs per training pool")
++    gold_heads = train_rm_ensemble(e_ch[half:-400], e_rj[half:-400], 8, seed0=9000)
+     def gold_score(emb): return np.mean([h.score(emb) for h in gold_heads], 0)
+-    e_ch_te = embed_texts(ch[-400:], "chosen_te"); e_rj_te = embed_texts(rj[-400:], "rejected_te")
++    e_ch_te, e_rj_te = e_ch[-400:], e_rj[-400:]
+     gold_acc = float(np.mean(gold_score(e_ch_te) > gold_score(e_rj_te)))
+     G = gold_score(e_flat).reshape(len(prompts), n)            # gold reward of every candidate
+ 
