@@ -15,4 +15,4 @@ Source measurements from MAST HSC v3 Summary MagAper2 and HCV retain their origi
 
 [Download ALT26.zip](ALT26.zip) · [SHA-256](ALT26.zip.sha256)
 
-Zenodo DOI reserved for this release — [10.5281/zenodo.25535965](https://doi.org/10.5281/zenodo.25535965). The DOI resolves upon Zenodo publication.
+[Zenodo record](https://zenodo.org/records/25535965) · DOI [10.5281/zenodo.25535965](https://doi.org/10.5281/zenodo.25535965) · [Toni Mladenovski on ORCID](https://orcid.org/0009-0009-8343-662X)
