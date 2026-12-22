@@ -9,6 +9,7 @@ Use the GitHub revision to reproduce a release and the corresponding Zenodo vers
 | Finite-graph random-walk checks | 0.1 | [Files](https://github.com/eit-orbitos/EIT-Research-Benchmarks-2026-12/tree/44a59688ad7400e030eac905fce12d25a5c78e89/finite_walks) | Publication pending | [Work 235746748](https://orcid.org/0009-0009-8343-662X/work/235746748) |
 | Qubit-shuttling reproducibility benchmark | 0.1 | [Files](https://github.com/eit-orbitos/EIT-QST-SHUTTLE-01/tree/6f733a2d529b87d9e65edddca9a568d9f7148c41) | [10.5281/zenodo.24893551](https://doi.org/10.5281/zenodo.24893551) | [Work 235753186](https://orcid.org/0009-0009-8343-662X/work/235753186) |
 | Room-temperature hBN benchmark for K2 and Paper 4 | 0.1 | [Files](https://github.com/eit-orbitos/EIT-Research-Benchmarks-2026-12/tree/478f0e2fe6b6f60ca061fd5e73b53a17e57c1ba7/hbn/v0.1) | [10.5281/zenodo.24886033](https://doi.org/10.5281/zenodo.24886033) | [Work 235732660](https://orcid.org/0009-0009-8343-662X/work/235732660) |
+| EIT Puzzle Benchmark | R02 | [Files](https://github.com/eit-orbitos/EIT-Research-Benchmarks-2026-12/tree/main/eit_puzzle/R02) | Publication pending | Pending |
 
 ## Previously archived EIT research software
 

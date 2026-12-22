@@ -1,0 +1,658 @@
+[
+  {
+    "id": "S01",
+    "family": "SPELL",
+    "data": {
+      "word": "clod",
+      "choices": [
+        "cloud",
+        "cold",
+        "cord"
+      ]
+    }
+  },
+  {
+    "id": "S02",
+    "family": "SPELL",
+    "data": {
+      "word": "drumm",
+      "choices": [
+        "drain",
+        "dome",
+        "drum"
+      ]
+    }
+  },
+  {
+    "id": "S03",
+    "family": "SPELL",
+    "data": {
+      "word": "bake",
+      "choices": [
+        "stage",
+        "lake",
+        "break"
+      ]
+    }
+  },
+  {
+    "id": "S04",
+    "family": "SPELL",
+    "data": {
+      "word": "stone",
+      "choices": [
+        "stove",
+        "tones",
+        "stone"
+      ]
+    }
+  },
+  {
+    "id": "S05",
+    "family": "SPELL",
+    "data": {
+      "word": "",
+      "choices": [
+        "owl",
+        "of",
+        "in",
+        "a"
+      ]
+    }
+  },
+  {
+    "id": "S06",
+    "family": "SPELL",
+    "data": {
+      "word": "k",
+      "choices": [
+        "eu",
+        "",
+        "ks",
+        "kite"
+      ]
+    }
+  },
+  {
+    "id": "S07",
+    "family": "SPELL",
+    "data": {
+      "word": "",
+      "choices": [
+        "u",
+        "qu",
+        "x",
+        ""
+      ]
+    }
+  },
+  {
+    "id": "S08",
+    "family": "SPELL",
+    "data": {
+      "word": "ab",
+      "choices": [
+        "ba",
+        "abc",
+        "bba"
+      ]
+    }
+  },
+  {
+    "id": "S09",
+    "family": "SPELL",
+    "data": {
+      "word": "on",
+      "choices": [
+        "an",
+        "one",
+        "n",
+        "ox",
+        "son",
+        "in"
+      ]
+    }
+  },
+  {
+    "id": "S10",
+    "family": "SPELL",
+    "data": {
+      "word": "dart",
+      "choices": [
+        "dirt",
+        "odd",
+        "duck",
+        "dark"
+      ]
+    }
+  },
+  {
+    "id": "S11",
+    "family": "SPELL",
+    "data": {
+      "word": "aaaa",
+      "choices": [
+        "aaa",
+        "aa",
+        "aaaaa",
+        "abb"
+      ]
+    }
+  },
+  {
+    "id": "S12",
+    "family": "SPELL",
+    "data": {
+      "word": "ababa",
+      "choices": [
+        "babab",
+        "ab",
+        "bbbbb"
+      ]
+    }
+  },
+  {
+    "id": "S13",
+    "family": "SPELL",
+    "data": {
+      "word": "glow",
+      "choices": [
+        "glum",
+        "flow",
+        "glad",
+        "owl"
+      ]
+    }
+  },
+  {
+    "id": "S14",
+    "family": "SPELL",
+    "data": {
+      "word": "dart",
+      "choices": [
+        "dark",
+        "dirt",
+        "odd",
+        "duck"
+      ]
+    }
+  },
+  {
+    "id": "S15",
+    "family": "SPELL",
+    "data": {
+      "word": "abcdefghijkl",
+      "choices": [
+        "def",
+        "yz"
+      ]
+    }
+  },
+  {
+    "id": "S16",
+    "family": "SPELL",
+    "data": {
+      "word": "zoo",
+      "choices": [
+        "moose",
+        "zoologically",
+        "oo"
+      ]
+    }
+  },
+  {
+    "id": "C01",
+    "family": "CAPS",
+    "data": {
+      "text": "Eve sent a parcel to Oslo on Tuesday."
+    }
+  },
+  {
+    "id": "C02",
+    "family": "CAPS",
+    "data": {
+      "text": "Rain Rain fell in Lima, then Rain returned."
+    }
+  },
+  {
+    "id": "C03",
+    "family": "CAPS",
+    "data": {
+      "text": "NASA wrote to McKay about iOS and OpenAI."
+    }
+  },
+  {
+    "id": "C04",
+    "family": "CAPS",
+    "data": {
+      "text": "a A z Z az AZ Za zA"
+    }
+  },
+  {
+    "id": "C05",
+    "family": "CAPS",
+    "data": {
+      "text": ""
+    }
+  },
+  {
+    "id": "C06",
+    "family": "CAPS",
+    "data": {
+      "text": "eBay is near aBC and xYz."
+    }
+  },
+  {
+    "id": "C07",
+    "family": "CAPS",
+    "data": {
+      "text": " 48... #! + _ / 9 — ☂ "
+    }
+  },
+  {
+    "id": "C08",
+    "family": "CAPS",
+    "data": {
+      "text": "O'Neil met Jean-Luc at King's Cross."
+    }
+  },
+  {
+    "id": "C09",
+    "family": "CAPS",
+    "data": {
+      "text": "aB4Blue_A1Z_3D west2East"
+    }
+  },
+  {
+    "id": "C10",
+    "family": "CAPS",
+    "data": {
+      "text": "\tEast\r\nNorth  west\n\tSouth "
+    }
+  },
+  {
+    "id": "C11",
+    "family": "CAPS",
+    "data": {
+      "text": "(Ivy),[Elm]...Oak!Pine"
+    }
+  },
+  {
+    "id": "C12",
+    "family": "CAPS",
+    "data": {
+      "text": "Åsa met Émile near SãoPaulo and 北Nova京."
+    }
+  },
+  {
+    "id": "C13",
+    "family": "CAPS",
+    "data": {
+      "text": "ÁB met éClair and Café."
+    }
+  },
+  {
+    "id": "C14",
+    "family": "CAPS",
+    "data": {
+      "text": "🚲Bike🗺️MAP goes to 🪐Orbit"
+    }
+  },
+  {
+    "id": "C15",
+    "family": "CAPS",
+    "data": {
+      "text": "Go-go-Go_Go 7Go go\tGo"
+    }
+  },
+  {
+    "id": "C16",
+    "family": "CAPS",
+    "data": {
+      "text": "🌱.................................................................................................................................................................................................Willow"
+    }
+  },
+  {
+    "id": "M01",
+    "family": "MATH",
+    "data": {
+      "expr": "0"
+    }
+  },
+  {
+    "id": "M02",
+    "family": "MATH",
+    "data": {
+      "expr": "9+4*7-2"
+    }
+  },
+  {
+    "id": "M03",
+    "family": "MATH",
+    "data": {
+      "expr": "13 - 8 - 7"
+    }
+  },
+  {
+    "id": "M04",
+    "family": "MATH",
+    "data": {
+      "expr": "8*(3-11)+2"
+    }
+  },
+  {
+    "id": "M05",
+    "family": "MATH",
+    "data": {
+      "expr": "(5-18)*(4-10)"
+    }
+  },
+  {
+    "id": "M06",
+    "family": "MATH",
+    "data": {
+      "expr": "30-(17-(5-9))"
+    }
+  },
+  {
+    "id": "M07",
+    "family": "MATH",
+    "data": {
+      "expr": "   ( ( 12  ) +  5 ) * 2   "
+    }
+  },
+  {
+    "id": "M08",
+    "family": "MATH",
+    "data": {
+      "expr": "(621-621)*(5+6*8)-4"
+    }
+  },
+  {
+    "id": "M09",
+    "family": "MATH",
+    "data": {
+      "expr": "9007199254740993*3-27021597764222976"
+    }
+  },
+  {
+    "id": "M10",
+    "family": "MATH",
+    "data": {
+      "expr": "2*(3+4*5)-7+6                                                                                                           "
+    }
+  },
+  {
+    "id": "B01",
+    "family": "BASE",
+    "data": {
+      "base": 2,
+      "numeral": "0"
+    }
+  },
+  {
+    "id": "B02",
+    "family": "BASE",
+    "data": {
+      "base": 2,
+      "numeral": "0001011001"
+    }
+  },
+  {
+    "id": "B03",
+    "family": "BASE",
+    "data": {
+      "base": 3,
+      "numeral": "202012"
+    }
+  },
+  {
+    "id": "B04",
+    "family": "BASE",
+    "data": {
+      "base": 9,
+      "numeral": "80708"
+    }
+  },
+  {
+    "id": "B05",
+    "family": "BASE",
+    "data": {
+      "base": 10,
+      "numeral": "000012034"
+    }
+  },
+  {
+    "id": "B06",
+    "family": "BASE",
+    "data": {
+      "base": 11,
+      "numeral": "A00A"
+    }
+  },
+  {
+    "id": "B07",
+    "family": "BASE",
+    "data": {
+      "base": 16,
+      "numeral": "F09AB5"
+    }
+  },
+  {
+    "id": "B08",
+    "family": "BASE",
+    "data": {
+      "base": 17,
+      "numeral": "G01FG"
+    }
+  },
+  {
+    "id": "B09",
+    "family": "BASE",
+    "data": {
+      "base": 35,
+      "numeral": "Y00XA"
+    }
+  },
+  {
+    "id": "B10",
+    "family": "BASE",
+    "data": {
+      "base": 36,
+      "numeral": "ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ"
+    }
+  },
+  {
+    "id": "D01",
+    "family": "SERIES",
+    "data": {
+      "order": 0,
+      "terms": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "D02",
+    "family": "SERIES",
+    "data": {
+      "order": 0,
+      "terms": [
+        -1000000,
+        -1000000,
+        -1000000,
+        -1000000,
+        -1000000
+      ]
+    }
+  },
+  {
+    "id": "D03",
+    "family": "SERIES",
+    "data": {
+      "order": 1,
+      "terms": [
+        7,
+        3,
+        -1
+      ]
+    }
+  },
+  {
+    "id": "D04",
+    "family": "SERIES",
+    "data": {
+      "order": 1,
+      "terms": [
+        1000000,
+        830000,
+        660000,
+        490000,
+        320000,
+        150000,
+        -20000,
+        -190000,
+        -360000,
+        -530000,
+        -700000,
+        -870000
+      ]
+    }
+  },
+  {
+    "id": "D05",
+    "family": "SERIES",
+    "data": {
+      "order": 2,
+      "terms": [
+        9,
+        4,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "D06",
+    "family": "SERIES",
+    "data": {
+      "order": 2,
+      "terms": [
+        -11,
+        -5,
+        -1,
+        1,
+        1,
+        -1,
+        -5,
+        -11
+      ]
+    }
+  },
+  {
+    "id": "D07",
+    "family": "SERIES",
+    "data": {
+      "order": 3,
+      "terms": [
+        4,
+        -5,
+        -14,
+        -23,
+        -32,
+        -41,
+        -50
+      ]
+    }
+  },
+  {
+    "id": "D08",
+    "family": "SERIES",
+    "data": {
+      "order": 3,
+      "terms": [
+        7,
+        -2,
+        -7,
+        -7,
+        -1,
+        12,
+        33,
+        63
+      ]
+    }
+  },
+  {
+    "id": "D09",
+    "family": "SERIES",
+    "data": {
+      "order": 4,
+      "terms": [
+        1,
+        -5,
+        -3,
+        0,
+        0,
+        -4
+      ]
+    }
+  },
+  {
+    "id": "D10",
+    "family": "SERIES",
+    "data": {
+      "order": 4,
+      "terms": [
+        -4,
+        -4,
+        -2,
+        5,
+        11,
+        1,
+        -49,
+        -172,
+        -410,
+        -814,
+        -1444
+      ]
+    }
+  },
+  {
+    "id": "D11",
+    "family": "SERIES",
+    "data": {
+      "order": 5,
+      "terms": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        30
+      ]
+    }
+  },
+  {
+    "id": "D12",
+    "family": "SERIES",
+    "data": {
+      "order": 5,
+      "terms": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2100,
+        12600,
+        44100,
+        117600,
+        264600,
+        529200,
+        970200
+      ]
+    }
+  }
+]

@@ -1,0 +1,297 @@
+[
+  {
+    "id": "NS01",
+    "family": "SPELL",
+    "data": {
+      "word": "fern",
+      "choices": [
+        "fern",
+        "fern"
+      ]
+    }
+  },
+  {
+    "id": "NS02",
+    "family": "SPELL",
+    "data": {
+      "word": "owl",
+      "choices": [
+        "oil"
+      ]
+    }
+  },
+  {
+    "id": "NS03",
+    "family": "SPELL",
+    "data": {
+      "word": "cat",
+      "choices": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g"
+      ]
+    }
+  },
+  {
+    "id": "NS04",
+    "family": "SPELL",
+    "data": {
+      "word": "abcdefghijklm",
+      "choices": [
+        "ax",
+        "by"
+      ]
+    }
+  },
+  {
+    "id": "NS05",
+    "family": "SPELL",
+    "data": {
+      "word": "fern",
+      "choices": [
+        "Fern",
+        "fan"
+      ]
+    }
+  },
+  {
+    "id": "NS06",
+    "family": "SPELL",
+    "data": {
+      "word": "café",
+      "choices": [
+        "cafe",
+        "cap"
+      ]
+    }
+  },
+  {
+    "id": "NC01",
+    "family": "CAPS",
+    "data": {
+      "text": "🌱..................................................................................................................................................................................................Willow"
+    }
+  },
+  {
+    "id": "NC02",
+    "family": "CAPS",
+    "data": {}
+  },
+  {
+    "id": "NC03",
+    "family": "CAPS",
+    "data": {
+      "text": "oak",
+      "locale": "en"
+    }
+  },
+  {
+    "id": "NC04",
+    "family": "CAPS",
+    "data": {
+      "text": null
+    }
+  },
+  {
+    "id": "NC05",
+    "family": "CAPS",
+    "data": {
+      "text": [
+        "oak",
+        "tree"
+      ]
+    }
+  },
+  {
+    "id": "NC06",
+    "family": "CAPS",
+    "data": {
+      "text": 13
+    }
+  },
+  {
+    "id": "NM01",
+    "family": "MATH",
+    "data": {
+      "expr": "2*(-3)"
+    }
+  },
+  {
+    "id": "NM02",
+    "family": "MATH",
+    "data": {
+      "expr": "7+05"
+    }
+  },
+  {
+    "id": "NM03",
+    "family": "MATH",
+    "data": {
+      "expr": "4*(3+2"
+    }
+  },
+  {
+    "id": "NM04",
+    "family": "MATH",
+    "data": {
+      "expr": "2(4+5)"
+    }
+  },
+  {
+    "id": "NM05",
+    "family": "MATH",
+    "data": {
+      "expr": "1\t+2"
+    }
+  },
+  {
+    "id": "NM06",
+    "family": "MATH",
+    "data": {
+      "expr": "3+4                                                                                                                      "
+    }
+  },
+  {
+    "id": "NB01",
+    "family": "BASE",
+    "data": {
+      "base": 1,
+      "numeral": "0"
+    }
+  },
+  {
+    "id": "NB02",
+    "family": "BASE",
+    "data": {
+      "base": 37,
+      "numeral": "10"
+    }
+  },
+  {
+    "id": "NB03",
+    "family": "BASE",
+    "data": {
+      "base": 12,
+      "numeral": "B0C"
+    }
+  },
+  {
+    "id": "NB04",
+    "family": "BASE",
+    "data": {
+      "base": 16,
+      "numeral": "1a"
+    }
+  },
+  {
+    "id": "NB05",
+    "family": "BASE",
+    "data": {
+      "base": 10,
+      "numeral": ""
+    }
+  },
+  {
+    "id": "NB06",
+    "family": "BASE",
+    "data": {
+      "base": 2,
+      "numeral": "11111111111111111111111111111111111111111111111111111111111111111"
+    }
+  },
+  {
+    "id": "ND01",
+    "family": "SERIES",
+    "data": {
+      "order": 6,
+      "terms": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": "ND02",
+    "family": "SERIES",
+    "data": {
+      "order": 3,
+      "terms": [
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "id": "ND03",
+    "family": "SERIES",
+    "data": {
+      "order": 1,
+      "terms": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  },
+  {
+    "id": "ND04",
+    "family": "SERIES",
+    "data": {
+      "order": 1,
+      "terms": [
+        999999,
+        1000000,
+        1000001
+      ]
+    }
+  },
+  {
+    "id": "ND05",
+    "family": "SERIES",
+    "data": {
+      "order": 2,
+      "terms": [
+        0,
+        1,
+        4,
+        9,
+        16,
+        26
+      ]
+    }
+  },
+  {
+    "id": "ND06",
+    "family": "SERIES",
+    "data": {
+      "order": 1,
+      "terms": [
+        0,
+        true,
+        2
+      ]
+    }
+  }
+]

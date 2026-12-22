@@ -1,0 +1,96 @@
+{
+  "name": "EIT Puzzle Benchmark R02",
+  "authors": [
+    "Toni Mladenovski",
+    "Mihail Mladenski"
+  ],
+  "version": "R02",
+  "release_date": "2026-12-22",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "validation_date": "2026-12-20",
+  "scope": "Local reference computations on fixed inputs",
+  "local_checks": {
+    "additional_unscored": {
+      "K2": "NOT_RUN",
+      "caps_strings": 1555,
+      "spell_pairs": 225,
+      "trace_matches": 1780
+    },
+    "caps_spans": 47,
+    "cases": 64,
+    "cases_sha256": "7434e80cdecebca2a308d28d1934e1c612850796d411e89a10762eb08b2a7887",
+    "exact": 64,
+    "exact_trace_matches": 64,
+    "family": {
+      "BASE": 10,
+      "CAPS": 16,
+      "MATH": 10,
+      "SERIES": 12,
+      "SPELL": 16
+    },
+    "fresh_node_matches": 64,
+    "fresh_python_matches": 64,
+    "g3_transport": "PASS",
+    "game_runs": 0,
+    "key_sha256": "dab0b8f4700c691f813511b575cc1c8dd446a1983f753ea81f5246819a62613a",
+    "local_semantics": "PASS",
+    "malformed_cases": 30,
+    "node": "v24.24.0",
+    "oracle_sha256": "e885129a6402557c650fc0fdd0c89b9c8a6a147a4a66499b7fd64749c90c17a5",
+    "paper4_g3": "NOT_RUN",
+    "python": "3.12.16",
+    "rejected_by_both": 30,
+    "scoring_checks": 18,
+    "solver_sha256": "2f87b966627449b8eb5dbd539a1d738159c3e8e046eaf7a2d90312abd369f521",
+    "spell_distances": 57
+  },
+  "k2": {
+    "engine": "K2 LP-CERT-01 via EIT 2.7.7rc9+autoval.1",
+    "invocations": 288,
+    "mutations": 160,
+    "passed_by_kind": {
+      "append_character": 5,
+      "dual_weight": 64,
+      "grid_origin": 16,
+      "losing_distance": 15,
+      "minimum": 1,
+      "numeric_result": 32,
+      "replay": 64,
+      "span_mask": 16,
+      "swap_tokens": 11,
+      "valid": 64
+    },
+    "rejected": 160,
+    "replay": 64,
+    "task_status": "PASS",
+    "valid": 64,
+    "verifier_sha256": "dcd4ed41ebe2d47f5343395613d931f62ddf06dc4564c482de6ed910db0e8418"
+  },
+  "audit": {
+    "cases": 64,
+    "character_flags": 606,
+    "checks": {
+      "append_character": 5,
+      "dual_weight": 64,
+      "grid_origin": 16,
+      "losing_distance": 15,
+      "minimum": 1,
+      "numeric_result": 32,
+      "replay": 64,
+      "span_mask": 16,
+      "swap_tokens": 11,
+      "valid": 64
+    },
+    "distance_grids": 57,
+    "grid_cells": 1142,
+    "inequalities": 4465,
+    "matched_receipts": 288,
+    "numeric_traces": 32,
+    "offline_audit": "PASS",
+    "rejected_mutations": 160,
+    "selected_spans": 47,
+    "variables": 2084
+  },
+  "native_paper_4_g3": "NOT_RUN",
+  "external_candidate": "NOT_RUN"
+}

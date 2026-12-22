@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this benchmark and its version when reporting results."
+title: "EIT Puzzle Benchmark R02"
+type: software
+version: "R02"
+date-released: 2026-12-22
+authors:
+  - family-names: "Mladenovski"
+    given-names: "Toni"
+    orcid: "https://orcid.org/0009-0009-8343-662X"
+  - family-names: "Mladenski"
+    given-names: "Mihail"
+license: PolyForm-Noncommercial-1.0.0
+repository-code: https://github.com/eit-orbitos/EIT-Research-Benchmarks-2026-12
+url: https://github.com/eit-orbitos/EIT-Research-Benchmarks-2026-12/tree/main/eit_puzzle/R02
+abstract: >-
+  EIT Puzzle Benchmark R02 is an offline benchmark of 64 synthetic tasks in spelling distance, capitalization, integer arithmetic, positional numerals and finite differences. The participant archive contains the cases, rules and a blank response template. A separate evaluation archive provides Python and JavaScript reference implementations, exact scoring, 30 invalid input controls, mathematical certificate construction and a proposed Paper 4 G3 file adapter. In the recorded local validation, the two implementations agreed on 64 of 64 cases. K2 accepted 64 valid certificates, rejected 160 altered certificates and reproduced 64 receipts. The release reports reference checks only. Native Paper 4 G3 execution and external candidate evaluation remain untested.
+keywords:
+  - benchmark
+  - reproducibility
+  - synthetic data
+  - exact arithmetic
+  - certificate verification
