@@ -14,3 +14,5 @@ Independent Python verification passed 73/73 cases including 72 negative control
 Source measurements from MAST HSC v3 Summary MagAper2 and HCV retain their original terms. See https://archive.stsci.edu/ and the retrieval URLs in truth/TRUTH_52.csv. No NASA or STScI endorsement is implied. EIT Networks LLC documentation uses CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). EIT software and viewer use PolyForm Noncommercial 1.0.0 (https://polyformproject.org/licenses/noncommercial/1.0.0/).
 
 [Download ALT26.zip](ALT26.zip) · [SHA-256](ALT26.zip.sha256)
+
+Zenodo DOI reserved for this release — [10.5281/zenodo.25535965](https://doi.org/10.5281/zenodo.25535965). The DOI resolves upon Zenodo publication.
